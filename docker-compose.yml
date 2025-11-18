@@ -6,11 +6,11 @@ services:
     container_name: mysql_db
     environment:
       MYSQL_ROOT_PASSWORD: supersecret
-      MYSQL_DATABASE: mydatabase
+      MYSQL_DATABASE: learn-database
       MYSQL_USER: myuser
-      MYSQL_PASSWORD: mypassword
+      MYSQL_PASSWORD: mypassword@
     ports:
-      - "3306:3306"
+      - "3307:3306"
     volumes:
       - mysql_data:/var/lib/mysql
     restart: always
